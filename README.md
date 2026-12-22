@@ -62,3 +62,4 @@ Assign one destination and nothing else for the first week. A single cutoff or p
 Xfer Cthulhu is a product of Xfer Records. Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by Xfer Records. Plugin behaviour and available options depend on the version installed.
 
 <!-- m:fb726d4ab0 -->
+
